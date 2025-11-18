@@ -1,0 +1,9 @@
+GameDev-G1/
+├── assets/          # Static assets (images, icons, fonts)
+├── css/             # Global stylesheets
+├── js/              # Client-side JavaScript
+├── navigation/      # Navigation components
+│   └── friends/     # Social/community features
+├── api/             # Backend API endpoints
+├── includes/        # PHP includes and utilities
+└── index.php        # Main entry point
